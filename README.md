@@ -45,7 +45,7 @@ Coursework in Psychological and Brain Sciences
 **Baylor College of Medicine** | Houston, TX | Jan. 2023 – Jan. 2025  
 ***Post-bac RA; Research Technician; Advisors: Drs. Jeannie Chin, Hsiao-Tuan Chao***
 
-- Conducted 22 behavioral experiments on 200 mice, analyzing 4 anxiety tests in R, finding that a mouse model of an *EBF3*-related rare neurodevelopmental disorder showed significantly less anxiety than control groups.
+- Conducted 20+ behavioral experiments on ~200 mice to study a rare EBF3-related neurodevelopmental disorder; analyzed light-dark anxiety test data from 72 mice across 6 blinded genotype groups in R using two-way ANOVA.
 - Quantified *Bach1*-pathway mRNA and protein expression in J20 mice to study genetic susceptibility to Alzheimer's disease and its relationship with epilepsy.
 
 **Smith College** | Northampton, MA | Jan. 2021 – Dec. 2022  
